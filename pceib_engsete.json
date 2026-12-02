@@ -1,0 +1,882 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "A person who has incurred liability as an agent, has a right to be indemnified by his principal, unless:",
+    "options": {
+      "A": "his act was not authorized by the principal",
+      "B": "he was in breach of his duties as an agent",
+      "C": "he incurred money or expended money solely as a result of his own fault",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 2,
+    "question": "Which of the following statements correctly describes the Right of Lien?",
+    "options": {
+      "A": "An agent may have the right to retain goods belonging to his principal if there is any money outstanding in his favour",
+      "B": "A principal may have the right to revoke an agent’s authority",
+      "C": "An agent may have the right of renouncing the agency",
+      "D": "An agent may have the right to act as a middle-man between the principal and a third-party"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "question": "An agency may be terminated by which of the following acts?",
+    "options": {
+      "A": "Completion of the business or specific act",
+      "B": "Agreement between parties to the contract",
+      "C": "Death of either the principal or the agent",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "question": "If an insurance claim arises, the agent can take all of the following actions, except:",
+    "options": {
+      "A": "Give advice to the insured of the claims requirement",
+      "B": "Give the insured an indication of acceptance or rejection of the claim",
+      "C": "Inform the insurer of any potential claims without consent from the insured",
+      "D": "Inform the insured that the insurer’s investigation and processing of a claim is not prejudiced"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "question": "Which of the following descriptions/definitions of a contract is false?",
+    "options": {
+      "A": "It is an agreement enforceable by law",
+      "B": "It is a legally binding agreement between two or more parties",
+      "C": "It is a promise to perform one or more acts whereby the promise must be fulfilled by all parties",
+      "D": "It is an agreement governing the obligations of the insurer and the rights of the insured"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "question": "Which of the following is NOT essential to insurable interest?",
+    "options": {
+      "A": "There must be some property, rights, interest or potential liability capable of being insured",
+      "B": "The property, rights, interest or potential liability must be the subject matter of the insurance",
+      "C": "The insured must not stand in a relationship, recognized by law, with the subject matter of the insurance",
+      "D": "The proposer must benefit from the continued existence of the subject matter of the contract or be prejudiced by its loss"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "question": "Which of the following characteristics of Group Insurance is true?",
+    "options": {
+      "A": "There is a master contract",
+      "B": "There is an experience rating",
+      "C": "There are eligibility requirements",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "question": "Third-party insurance policies do NOT require insurable interest between the proposer and insured.",
+    "options": {
+      "A": "True",
+      "B": "True, only if the proposer and insured are related",
+      "C": "True, only if the proposer and insured are not related",
+      "D": "False"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 9,
+    "question": "What is a Cover Note in insurance?",
+    "options": {
+      "A": "A document highlighting any additional coverage added to the policy",
+      "B": "A temporary cover before an insurance policy is issued",
+      "C": "The cover page of an insurance policy",
+      "D": "A note from the insurer to the insured"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 10,
+    "question": "Certificate of Insurance is normally used in all the following, except in:",
+    "options": {
+      "A": "Life insurance",
+      "B": "Work injury compensation",
+      "C": "Motor Insurance",
+      "D": "Marine insurance"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 11,
+    "question": "Which of the following statements about a Cover Note is false?",
+    "options": {
+      "A": "It is valid only for a certain period",
+      "B": "It is subject to the usual terms and conditions of the insurance policy for that class of business",
+      "C": "It is subject to any further special clauses (if applicable)",
+      "D": "It is subject to the insurance policy being in force and issued"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 12,
+    "question": "The Certificate of Insurance for Motor Insurance must be kept by the _________ at all times.",
+    "options": {
+      "A": "Traffic Police",
+      "B": "Government",
+      "C": "Motorist",
+      "D": "Insurer"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 13,
+    "question": "The statement “In witness whereof, this Policy has been signed by and on behalf of the Company”, is know as:",
+    "options": {
+      "A": "Attestation clause",
+      "B": "Express Warranty",
+      "C": "Implied Warranty",
+      "D": "Endorsement"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 14,
+    "question": "Conditions precedent to liability are conditions which must be fulfilled:",
+    "options": {
+      "A": "before the contract can become valid",
+      "B": "if the contract is to continue once it becomes binding",
+      "C": "before the insured is legally entitled to recover under the contract",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 15,
+    "question": "Which of the following insurance terms can be described as “the right of one person (the insurer) to take over the rights of another (the insured)”?",
+    "options": {
+      "A": "Subrogation",
+      "B": "Sublet",
+      "C": "Right of Lien",
+      "D": "Assignment"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "question": "Which of the following insurance terms is used to make sure that an insured person does not get more than an indemnity by claiming for the same loss/damage from both the insurance policy and another source?",
+    "options": {
+      "A": "Subrogation",
+      "B": "Sublet",
+      "C": "Right of Lien",
+      "D": "Assignment"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 17,
+    "question": "Under Common Law, the insurer must _______ the insured before they can exercise subrogation rights.",
+    "options": {
+      "A": "insure",
+      "B": "inform",
+      "C": "indemnify",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 18,
+    "question": "With regards to subrogation, if there is any surplus after the insurers have recovered their money, the:",
+    "options": {
+      "A": "insurer is entitled to keep it.",
+      "B": "insured is entitled to keep it.",
+      "C": "money is split equally between the insurer and insured.",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "question": "Subrogation rights most frequently arise in:",
+    "options": {
+      "A": "tort",
+      "B": "contract",
+      "C": "reinsurance",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "question": "Waiver of subrogation rights most frequently arise in:",
+    "options": {
+      "A": "Reinsurance",
+      "B": "Life insurance",
+      "C": "Motor insurance",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "question": "Under Common Law, which requirement must be satisfied before Contribution arises?",
+    "options": {
+      "A": "Two or more policies of indemnity must exist",
+      "B": "Two or more policies must cover a common interest",
+      "C": "Two or more policies must be liable for the same loss",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 22,
+    "question": "Which of the following clauses, when added to an insurance policy, will cause that policy not to contribute, if there is another insurance policy in force?",
+    "options": {
+      "A": "Non-Contribution Clause",
+      "B": "Cancel-out Clause",
+      "C": "Common Interest Clause",
+      "D": "Basis of Contribution Clause"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "question": "Suppose a Householder’s Insurance policy covers a direct physical loss to a property resulting from fire or lightning. A fire occurred in a bedroom of a house. Firemen sprayed the other rooms to keep the fire from spreading. The water causes damage to the furniture, antiques, etc. In such a case:",
+    "options": {
+      "A": "the entire loss is covered, including the water damage",
+      "B": "the entire loss is covered, excluding the water damage",
+      "C": "nothing is covered",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 24,
+    "question": "Duties of an Agent to the Principal include all the following, except:",
+    "options": {
+      "A": "Obey the principal’s instruction under all circumstances",
+      "B": "Act in good faith towards the principal",
+      "C": "Account for money received on behalf of the principal",
+      "D": "Exercise proper care and skill"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "question": "An agent should not delegate his duties, except where the delegation:",
+    "options": {
+      "A": "is expressly consented by the principal",
+      "B": "is to be implied from the circumstances of the case",
+      "C": "relates to some purely administrative act for which no special skill or discretion is required",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 26,
+    "question": "Agents must act within the scope of their authority, which can be classified into all of the following, except:",
+    "options": {
+      "A": "actual authority",
+      "B": "implied authority",
+      "C": "temporary authority",
+      "D": "apparent authority"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "question": "Which of the following authorities is exercised, when an insurance agent collects the premium from the insured?",
+    "options": {
+      "A": "express authority",
+      "B": "apparent authority",
+      "C": "customary authority",
+      "D": "implied authority"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "question": "Which of the following authorities is exercised, when a broker negotiates with the insurer on the insured’s behalf without given authority?",
+    "options": {
+      "A": "express authority",
+      "B": "apparent authority",
+      "C": "customary authority",
+      "D": "implied authority"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 29,
+    "question": "Apparent authority is also known as:",
+    "options": {
+      "A": "Express authority",
+      "B": "Implied authority",
+      "C": "Usual authority",
+      "D": "Ostensible authority"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 30,
+    "question": "When an agent has acted outside the scope of what is permitted in the terms of the agency agreement, and the principal accepts the acts as having been done on his behalf, this is known as:",
+    "options": {
+      "A": "Waiver",
+      "B": "Estoppel",
+      "C": "Ratification",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 31,
+    "question": "All of the following are rules in relation to a valid ratification, except:",
+    "options": {
+      "A": "The agent who performed the act must have purported to act on behalf of the principal",
+      "B": "The principal should only ratify the affected parts of the contract",
+      "C": "The client must have believed that he was dealing with an authorized agent of the principal",
+      "D": "The agent must have represented himself as an agent of the principal"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 32,
+    "question": "The voluntary relinquishment of a known legal right, is known as:",
+    "options": {
+      "A": "Waiver",
+      "B": "Estoppel",
+      "C": "Ratification",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "question": "Which of the following is a benefit of displaying ethical behavior?",
+    "options": {
+      "A": "Self-respect",
+      "B": "Freedom from fear of discovery",
+      "C": "Continuity of Business",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 34,
+    "question": "_________ is the right of one insurer to recover an equitable proportion of a paid claim from another insurer who is also liable for the claim.",
+    "options": {
+      "A": "Contribution",
+      "B": "Tort",
+      "C": "Arbitration",
+      "D": "Litigation"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 35,
+    "question": "An insurer is allowed to let an insurance policy stand under a/an _________ breach of utmost good faith by the insured.",
+    "options": {
+      "A": "innocent",
+      "B": "fraudulent",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 36,
+    "question": "A fraudulent breach of utmost good faith by the insured allows the insurer to:",
+    "options": {
+      "A": "Keep the premium",
+      "B": "Void the policy as a whole",
+      "C": "Ignore the breach and allow the policy to stand",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 37,
+    "question": "Which of the following statements about Subrogation is true?",
+    "options": {
+      "A": "Subrogation exists to make sure that an insured person does not get more than an indemnity by claiming for the same loss or damage from another source",
+      "B": "Subrogation arises only where the insured has suffered a loss and has more than one avenue to recover the loss",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 38,
+    "question": "If an insurer were to take action against a third-party, the:",
+    "options": {
+      "A": "action against the third-party must be brought in the name of the insured",
+      "B": "action must be for the whole loss and not partially",
+      "C": "insurer must indemnify the insured before they can exercise subrogation rights",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 39,
+    "question": "An agent has the right to be indemnified by the principal, only if:",
+    "options": {
+      "A": "his act is not ratified by the principal",
+      "B": "he is in breach of his duties as an agent",
+      "C": "he pays out money in the performance as an agent",
+      "D": "his act is of an illegal nature"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 40,
+    "question": "Conditions precedent to the policy are conditions which must be fulfilled:",
+    "options": {
+      "A": "before the contract can become valid",
+      "B": "if the contract is to continue once it becomes binding",
+      "C": "before the insured is legally entitled to recover under the contract",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 41,
+    "question": "Which of the following details are stated in the Preamble Clause of an insurance policy?",
+    "options": {
+      "A": "It sets out in detail, precisely what the policy is insuring",
+      "B": "It states the parties to the contract",
+      "C": "It states the insured’s responsibility to establish that a loss falls within the policy contract",
+      "D": "It states the exclusions or exceptions in a policy document"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 42,
+    "question": "If an insurance claim arises, an insurer has all of the following rights, except:",
+    "options": {
+      "A": "Right to salvage the Property",
+      "B": "Right to abandonment",
+      "C": "Right to confiscation",
+      "D": "Subrogation"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 43,
+    "question": "Extensions are added to a policy, so that:",
+    "options": {
+      "A": "The insured can recover more than a strict indemnity",
+      "B": "The insurer pays less than the strict indemnity",
+      "C": "The premium is lower",
+      "D": "The policy can be extended to cover for a longer period of time"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 44,
+    "question": "In the event of a fire outbreak in an insured property, a fire insurance policy covers damage caused by:",
+    "options": {
+      "A": "water used for extinguishing the fire.",
+      "B": "fire fighters who broke down a door to perform rescue.",
+      "C": "falling walls or parts of a building where a fire was present.",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 45,
+    "question": "Fire insurance will remain effective under which of the following situations?",
+    "options": {
+      "A": "If a fall or displacement to the insured building was a result of a fire.",
+      "B": "If a fall or displacement to the insured building impaired its usefulness.",
+      "C": "If a fall or displacement to the insured building subjected it to an increased risk of fire.",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 46,
+    "question": "A palm oil producer conducts fermentation of palm oil seeds at its property which is covered by fire insurance. Which of the following damages is covered if a fire started as a result of the heating and drying process of palm oil seeds?",
+    "options": {
+      "A": "Damage to the palm oil seeds.",
+      "B": "Damage to property where fermentation was conducted.",
+      "C": "Damage to the surrounding property where fire had spread from the property where fermentation was conducted.",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 47,
+    "question": "Theft Insurance will only be payable when there is evidence of intrusive force and violence:",
+    "options": {
+      "A": "into the insured premises.",
+      "B": "out of the insured premises.",
+      "C": "Either of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 48,
+    "question": "Which of the following acts is covered under Theft Insurance?",
+    "options": {
+      "A": "Burglary",
+      "B": "Pilferage",
+      "C": "Shoplifting",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 49,
+    "question": "In order to make a valid Fire Insurance claim, which of the following actions must the insured perform?",
+    "options": {
+      "A": "Notify the police if the damage to the property was not malicious.",
+      "B": "Notify the insurer immediately following the damage to the property.",
+      "C": "Cease to carry out any actions on the insured property, even if done to prevent further damages to the property.",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 50,
+    "question": "A claim on Theft Insurance shall be payable even if:",
+    "options": {
+      "A": "material changes were made to the insured premises.",
+      "B": "the insured premises were unoccupied for a long period of time.",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 51,
+    "question": "A business owner can choose to insure on a ___________ Theft Insurance, if he feels that, should a theft occur to his property, the loss is unlikely to affect all his property at once.",
+    "options": {
+      "A": "Pro-rated basis",
+      "B": "First Loss basis",
+      "C": "Semi-Insured basis",
+      "D": "Partial Claim basis"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 52,
+    "question": "Upon the occurrence of any event which may give rise to a claim under a Theft Insurance policy, the insured must:",
+    "options": {
+      "A": "notify the police immediately.",
+      "B": "abandon the property to the insurer.",
+      "C": "use all means to recover the stolen property.",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 53,
+    "question": "Which of the following extensions when added to a Theft Insurance Policy, covers loss or damage to property due to unexplained reasons?",
+    "options": {
+      "A": "Hold-up extension",
+      "B": "Robbery extension",
+      "C": "Full Theft Cover extension",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 54,
+    "question": "Electronic Equipment Insurance DOES NOT cover damages related to or caused by:",
+    "options": {
+      "A": "Printing equipment",
+      "B": "Parts with a short service life",
+      "C": "Air conditioning system in the computer room",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 55,
+    "question": "Which of the following is covered under Electronic Equipment Insurance?",
+    "options": {
+      "A": "Aesthetic defects",
+      "B": "Elimination of functional failure",
+      "C": "Cost of reconstructing data files and programs",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 56,
+    "question": "Business Interruption Insurance is also known in the market as:",
+    "options": {
+      "A": "Loss of Profits Insurance",
+      "B": "Loss of Capital Insurance",
+      "C": "Loss of Revenue Insurance",
+      "D": "Loss of Business Insurance"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 57,
+    "question": "The period during which the policy is in force is known as the:",
+    "options": {
+      "A": "Period of cover",
+      "B": "Indemnity period",
+      "C": "Cover start date",
+      "D": "Commencement period"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 58,
+    "question": "Which of the following costs are NOT covered under Business Interruption Insurance?",
+    "options": {
+      "A": "Fees to engage a professional accountant to produce proof for claim.",
+      "B": "Fees to engage assessors to formulate and negotiate a claim.",
+      "C": "Rental expenses in the event of business interruption.",
+      "D": "Staff payroll in the event of business interruption."
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 59,
+    "question": "Which of the following values should be used to decide how much to insure under Business Interruption Insurance?",
+    "options": {
+      "A": "Peak gross profit",
+      "B": "Historical gross profit",
+      "C": "Current gross profit",
+      "D": "Potential future gross profit"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 60,
+    "question": "Which of the following factors should a business consider when implementing Business Interruption Insurance?",
+    "options": {
+      "A": "Sales trends",
+      "B": "Seasonality of sales",
+      "C": "Future contracts/projects",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 61,
+    "question": "The purpose for an insurer to impose an Excess on an insurance policy is to:",
+    "options": {
+      "A": "prevent excess claims from the insured.",
+      "B": "protect the insurer from having to pay an excessive amount of claims.",
+      "C": "prevent the insured from taking up an excessive number of insurance policies.",
+      "D": "encourage the insured to take greater care in preventing a loss event from happening."
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 62,
+    "question": "Which of the following losses can be covered under Business Interruption Insurance?",
+    "options": {
+      "A": "Loss of profits as a result of loss of contracts with customers.",
+      "B": "Loss of profits as a result of damage to its supplier's property.",
+      "C": "Loss of profits for a business that has been running for less than 12 months.",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 63,
+    "question": "_____________ is a deliberate act that causes harm to another person even though the harm was unintentional.",
+    "options": {
+      "A": "Violence",
+      "B": "Negligence",
+      "C": "Intentional tort",
+      "D": "Unintentional tort"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 64,
+    "question": "Which of the following is NOT classified as an intentional tort?",
+    "options": {
+      "A": "Libel",
+      "B": "Slander",
+      "C": "Negligence",
+      "D": "Misrepresentation"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 65,
+    "question": "An employer is not liable to pay compensation to an employee if he/she met with a traffic accident while:",
+    "options": {
+      "A": "taking company transport between home and workplace.",
+      "B": "travelling in private transport between home and workplace.",
+      "C": "travelling in private transport to a company meeting held outside the company’s premises.",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 66,
+    "question": "Tom is an employee of Amazon Corporation and works at their warehouse. While placing some goods on the warehouse shelf, it collapses onto Ben and fractures his right foot. Upon inspection of the shelf, it has a warning symbol prominently displayed with a recommended weight limit, but Ben had overlooked that. Amazo’s warehouse manager also did not actively monitor and upgrade the shelves to ensure that they could support their rapidly growing inventory of goods. Based on the Work Injury Compensation Act, is Amazon Corporation liable to pay compensation to Ben?",
+    "options": {
+      "A": "No",
+      "B": "Yes",
+      "C": "No, if Tom’s negligence is proven as the sole cause of the accident.",
+      "D": "Yes, only if Amazon Corporation’s negligence of safety procedures is proven to be a contributing cause of the accident."
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 67,
+    "question": "Under Workmen’s Compensation Act, compensation is payable if an employee, in the course of employment:",
+    "options": {
+      "A": "suffers an injury by an accident.",
+      "B": "suffers any of the above during overtime work.",
+      "C": "contracts a disease due to exposure to biological or chemical agents.",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 68,
+    "question": "Sally, an employee of Sunshine Corp, was travelling in her company vehicle for work related purposes. While in the vehicle, she made a sudden decision to make a detour to run some errands before going to the final work location but met with an accident midway and got injured. Based on the Workmen’s Compensation Act, is compensation payable?",
+    "options": {
+      "A": "Yes, if the detour was for work related purposes.",
+      "B": "Yes, if the detour was for personal reasons but still en route to the work location.",
+      "C": "No, if the detour was for personal reasons and not en route to the work location.",
+      "D": "No, because her purpose and location of the detour was not planned before the trip started."
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 69,
+    "question": "Under the Workmen’s Compensation Act, an employer is liable to pay compensation to an employee who suffers an injury during work, if during the course of his work, he:",
+    "options": {
+      "A": "disregards statutory regulations",
+      "B": "acts without his employer’s instruction",
+      "C": "Both of the above, if done for the purpose of his employer’s business",
+      "D": "None of the above, even if done for the purpose of his employer’s business"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 70,
+    "question": "Under the Workmen’s Compensation Act, compensation is payable to an employee who was involved in a workplace fight and suffered injuries as a result of:",
+    "options": {
+      "A": "self-defence",
+      "B": "retaliating during the fight",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 71,
+    "question": "Public Liability Insurance covers bodily injury or damage to property caused by the negligence of the insured, except where the injury or damage happens to:",
+    "options": {
+      "A": "a company.",
+      "B": "members of the public.",
+      "C": "an employee of the insured.",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 72,
+    "question": "Which of the following types of liabilities is covered under Public Liability Insurance?",
+    "options": {
+      "A": "Liability from negligently causing injury to others.",
+      "B": "Liability from negligently damaging another's property.",
+      "C": "Litigation costs incurred in the event of a claim against the insured.",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 73,
+    "question": "The occurrence or event for which indemnity is sought under a Public Liability Insurance policy must occur:",
+    "options": {
+      "A": "during the policy period of insurance.",
+      "B": "during or after the policy period of insurance.",
+      "C": "before or after the policy period of insurance.",
+      "D": "before or during the policy period of insurance."
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 74,
+    "question": "The occurrence of an accident for which indemnity is sought under a Product Liability Insurance policy must occur:",
+    "options": {
+      "A": "before the retroactive date as stated in the policy schedule.",
+      "B": "before or on the retroactive date as stated in the policy schedule.",
+      "C": "on or after the retroactive date as stated in the policy schedule.",
+      "D": "after the retroactive date as stated in the policy schedule."
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 75,
+    "question": "Which of the following is a benefit of a Directors’ and Officers’ Liability Insurance?",
+    "options": {
+      "A": "Indemnifies an individual director/officer against liability arising from any wrongful act in relation to the company.",
+      "B": "Indemnifies the company against the claim payments, which it is legally obligated to reimburse its directors/officers for any claims made against them, arising out of their wrongful acts.",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 76,
+    "question": "Which of the following documents can an insurer attach to an insurance policy to alter the terms and conditions of the standard insurance policy?",
+    "options": {
+      "A": "Clauses",
+      "B": "Extensions",
+      "C": "Exceptions",
+      "D": "Endorsements"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 77,
+    "question": "Which of the following characteristics of a driver can affect the premium rate of motor insurance?",
+    "options": {
+      "A": "Age",
+      "B": "Gender",
+      "C": "Occupation",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 78,
+    "question": "Which of the following characteristics of a motor vehicle can affect the premium rate of motor insurance?",
+    "options": {
+      "A": "Engine capacity",
+      "B": "Age of the vehicle",
+      "C": "Make and model of the vehicle",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 79,
+    "question": "If a tow truck is covered under Commercial Motor Vehicle Insurance, which of the following liabilities is covered?",
+    "options": {
+      "A": "Damage to the disabled vehicle being towed.",
+      "B": "Damage to the tow truck if it is being towed for reward.",
+      "C": "Damage to the tow truck when towing a disabled vehicle.",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 80,
+    "question": "Which of the following policies covers damage to the insured vehicle due to malicious acts? i) Motor Trade Insurance ; ii) Motorcycle Insurance ; iii) Private Motor Car Insurance ; iv) Commercial Motor Vehicle Insurance",
+    "options": {
+      "A": "i only",
+      "B": "i, ii",
+      "C": "iii, iv",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  }
+]
